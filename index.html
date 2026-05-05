@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Language Translation Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🌍 Language Translation Tool</h2>
+
+    <textarea id="inputText" placeholder="Enter text to translate"></textarea>
+
+    <div class="dropdowns">
+        <select id="sourceLang">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+            <option value="te">Telugu</option>
+            <option value="fr">French</option>
+        </select>
+
+        <select id="targetLang">
+            <option value="hi">Hindi</option>
+            <option value="en">English</option>
+            <option value="te">Telugu</option>
+            <option value="fr">French</option>
+        </select>
+    </div>
+
+    <button onclick="translateText()">Translate</button>
+
+    <textarea id="outputText" placeholder="Translated text" readonly></textarea>
+
+    <button onclick="copyText()">📋 Copy</button>
+
+    <p class="note">
+        Note: Translation accuracy may vary when using free APIs.
+    </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
